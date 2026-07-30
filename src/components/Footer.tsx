@@ -19,7 +19,7 @@ export function Footer() {
           <h3 className="mb-3 font-display text-brand-gold">Contato</h3>
           <ul className="space-y-1 text-sm">
             <li>WhatsApp: {displayPhone}</li>
-            <li>contato@fornadareal.com.br</li>
+            <li></li>
           </ul>
         </div>
 
@@ -46,7 +46,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-brand-gold/20 px-4 py-4 text-center text-xs text-brand-cream/50 sm:px-6">
-        © {new Date().getFullYear()} Fornada Real — Biscoitos artesanais de São Tiago-MG.
+        © {new Date().getFullYear()} Fornada Real — Biscoitos artesanais
       </div>
     </footer>
   );

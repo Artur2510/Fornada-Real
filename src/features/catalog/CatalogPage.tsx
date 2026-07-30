@@ -16,7 +16,7 @@ export function CatalogPage() {
           Catálogo de Biscoitos
         </h1>
         <p className="mx-auto mt-2 max-w-2xl text-brand-cream/80">
-          Biscoitos artesanais de São Tiago-MG, disponíveis por unidade ou em caixa fechada
+          Biscoitos artesanais, disponíveis por unidade ou em caixa fechada
           (60 unidades) para revenda.
         </p>
       </header>
