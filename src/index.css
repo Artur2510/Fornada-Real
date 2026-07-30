@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta oficial da marca — baseada no rótulo (brasão dourado sobre preto) */
+  --color-brand-black: #0d0d0d;
+  --color-brand-gold: #c9a227;
+  --color-brand-gold-light: #e8d28c;
+  --color-brand-cream: #f5efe3;
+  --color-brand-brown: #6b4226;
+  --color-brand-brown-dark: #4a2d19;
+
+  --font-display: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  @apply bg-brand-cream text-brand-brown-dark;
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
