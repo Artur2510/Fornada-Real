@@ -148,7 +148,7 @@ export const products: Product[] = [
     weightGrams: 100,
     type: "salgado",
     unitPrice: 5.0,
-    boxPrice: 270.0,
+    boxPrice: 300.0,
     boxQuantity: BOX_QUANTITY,
     image: "/products/palito-parmesao.jpg",
     fullImage: "/products/full/palito-parmesao.jpg",
