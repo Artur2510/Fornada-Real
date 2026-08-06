@@ -7,6 +7,12 @@
       "runtimeArgs": ["run", "dev"],
       "port": 5173,
       "autoPort": true
+    },
+    {
+      "name": "fornada-real-estoque-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /home/usuario/fornada-real-estoque && npm run dev -w apps/web"],
+      "port": 5173
     }
   ]
 }
